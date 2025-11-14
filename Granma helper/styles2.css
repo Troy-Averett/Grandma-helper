@@ -1,0 +1,60 @@
+body {
+  background: linear-gradient(90deg,rgb(105, 0, 0) 3%, rgb(51, 1, 1) 53%, rgb(0, 0, 0) 100%);
+}
+h1{
+ text-align: center;
+ font-size: xxx-large;
+ color:rgb(238, 6, 6);
+ font-style: oblique;
+}
+
+h2{
+ text-align: left;
+ font-size: xxx-large;
+ color:rgb(238, 6, 6);
+ font-style: oblique;
+ max-width: 1000px;
+}
+
+a{
+ text-align: center;
+ font-size: xxx-large;
+ color:rgb(238, 6, 6);
+ font-style: oblique;
+ max-width: fit-content;
+}
+
+img{
+ display: flex;
+ margin-left: auto;
+ align-self: auto;
+ width: 25%;
+ float: right;
+}
+
+.false{
+ max-width: 1060px;
+}
+
+.go{
+ border: 12px solid #ffd900;
+ text-align: left;
+ max-width: 40%;
+ text-align: center;
+ 
+}
+
+.back{
+ border: 12px solid #07f71b;
+ text-align: right;
+ max-width: 40%;
+ text-align: center;
+}
+
+.text{
+ font-size: xxx-large;
+ color:rgb(238, 6, 6);
+ font-style: oblique;
+ max-width: 60%;
+}
+

@@ -1,0 +1,11 @@
+body {
+  background-color: lightblue;
+  background: linear-gradient(90deg,rgb(78, 160, 192) 3%, rgb(13, 110, 175) 53%, rgb(231, 217, 93) 100%);
+
+}
+h1{
+  text-align: center;
+  background-color: antiquewhite;
+  font-family: 'Arial', sans-serif;
+  font-style: italic;
+}
